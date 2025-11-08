@@ -1,0 +1,21 @@
+# Node.js dependencies
+server/node_modules/
+web/node_modules/
+
+# Build outputs
+server/dist/
+web/dist/
+web/.vite/
+
+# Environment & local config
+.env
+*.env
+server/.env.local
+web/.env.local
+
+# Logs & misc
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
